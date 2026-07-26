@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat em Tempo Real</title>
+    <link rel="shortcut icon" href="icone.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="chat-container">
+        <!-- Cabeçalho -->
+        <header class="chat-header">
+            <h2>💬 Chat da Turma</h2>
+        </header>
+
+        <!-- Área onde as mensagens vão aparecer -->
+        <div id="messages" class="messages-area"></div>
+
+        <!-- Formulário de envio -->
+        <form id="chat-form" class="chat-input-area">
+            <input type="text" id="user-input" placeholder="Seu nome" required />
+            <input type="text" id="message-input" placeholder="Digite uma mensagem..." required autocomplete="off" />
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+
+    <!-- Script principal -->
+    <script type="module" src="script.js"></script>
+</body>
+</html>
