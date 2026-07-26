@@ -10,13 +10,13 @@ import {
 } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js";
 
 const firebaseConfig = {
-    apiKey: "SUA_API_KEY_AQUI",
-    authDomain: "SEU_PROJECT_ID.firebaseapp.com",
-    projectId: "SEU_PROJECT_ID",
-    storageBucket: "SEU_PROJECT_ID.appspot.com",
-    messagingSenderId: "SEU_SENDER_ID",
-    appId: "SEU_APP_ID"
-};
+    apiKey: "AIzaSyC2HuySfvlMRVMOBwsds3WQkSxbd-aAqeA",
+    authDomain: "projetochatbatepapo.firebaseapp.com",
+    projectId: "projetochatbatepapo",
+    storageBucket: "projetochatbatepapo.firebasestorage.app",
+    messagingSenderId: "309460871437",
+    appId: "1:309460871437:web:a4f3abc0853e79bb552844"
+  };
 
 const app = initializeApp(firebaseConfig);
 const db = getFirestore(app);
